@@ -9,7 +9,8 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB Connection URL (note: use 'mongo' as the host name)
-const uri = 'mongodb://mongo:27017';
+let uri = 'mongodb://mongo:27017';
+uri = "mongodb+srv://gujjari8686_db_user:3WEmvVhD7OrmEw6u@todo-cluster.gknm2af.mongodb.net/?retryWrites=true&w=majority&appName=todo-cluster"
 const client = new MongoClient(uri);
 
 // Connect to MongoDB
